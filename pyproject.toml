@@ -1,0 +1,28 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "ngdiscrepancy"
+version = "1.0.0"
+description = "Agent-based model of gonorrhoea transmission with simulated 4CMenB trials and observational studies"
+readme = "README.md"
+license = { file = "LICENSE" }
+requires-python = ">=3.11"
+dependencies = [
+    "numpy==1.26.4",
+    "numba==0.59.1",
+    "pandas==2.2.2",
+    "scipy==1.13.1",
+    "matplotlib==3.8.4",
+]
+
+[project.optional-dependencies]
+test = ["pytest==7.4.4"]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+markers = ["slow: model-level runs (minutes)"]

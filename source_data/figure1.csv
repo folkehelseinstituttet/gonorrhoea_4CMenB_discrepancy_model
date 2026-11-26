@@ -1,0 +1,14 @@
+box,title,body
+assumptions,Model assumptions varied between simulations,
+assumptions,Sexual networks,Exposure intensity in each population; heterogeneity in sexual activity
+assumptions,Transmission,Per-act transmission probability; proportion of infections symptomatic
+assumptions,Vaccine,Effectiveness; mode of action (leaky or all-or-nothing); blunting by prior infection
+model,Transmission model: NG and chlamydia in two linked populations,
+Trial group,Trial group,GBMSM; mainly casual encounters; high exposure intensity Calibrated to GoGoVax placebo-arm incidence
+Observational group,Observational group,Adolescents and young adults; mainly persistent partnerships Calibrated to NG incidence in a US cohort
+Simulated randomised trial,Simulated randomised trial,"Enrolment from the most active tiers, mainly after a recent NG diagnosis; vaccine or placebo (1:1) Design as GoGoVax"
+Simulated case-control study,Simulated case-control study,"Random sample of the population, 50% vaccinated; NG cases and chlamydia controls Design as most observational studies"
+Trial VE,Trial VE,1 − incidence rate ratio; compared with GoGoVax
+Case-control VE,Case-control VE,1 − odds ratio; compared with observational estimates
+Assumptions consistent with both trial and observational estimates,Assumptions consistent with both trial and observational estimates,
+Simulated England-like vaccination programme among GBMSM,Simulated England-like vaccination programme among GBMSM,"Vaccine models consistent with both estimates; impact on NG diagnoses, and VE estimated with the planned evaluation designs"

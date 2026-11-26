@@ -1,0 +1,7 @@
+source,setting,runs,q25_3m,median_3m,q75_3m,obs_mean_1y,obs_1y_0,obs_1y_1,obs_1y_2,obs_1y_3-4,obs_1y_5+
+model enrolees,p0.3_s0.3,5,1,2,3,,,,,,
+model observational group,p0.15_s0.3,5,,,,3.254,0.2776,0.2494,0.1399,0.132,0.2011
+model observational group,p0.3_s0.3,5,,,,1.801,0.4271,0.2502,0.1115,0.09198,0.1192
+model observational group,p0.3_s0.7,5,,,,3.097,0.29,0.2512,0.1381,0.1275,0.1933
+Natsal-3 men 16-24,,,,,,1.9,0.24,0.42,0.15,0.11,0.08
+Natsal-3 women 16-24,,,,,,1.5,0.23,0.5,0.12,0.09,0.06

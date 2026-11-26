@@ -1,0 +1,25 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite the article it was written for."
+title: "Code for: Possible explanations for the discrepancy between randomised trials and observational studies of the effectiveness of 4CMenB vaccine against gonorrhoea: a modelling study"
+version: 1.0.0
+license: MIT
+repository-code: "https://github.com/folkehelseinstituttet/gonorrhoea_4CMenB_discrepancy_model"
+authors:
+  - family-names: Midtbø
+    given-names: Jørgen Eriksson
+    affiliation: Norwegian Institute of Public Health
+  - family-names: Rø
+    given-names: Gunnar
+    affiliation: Norwegian Institute of Public Health
+  - family-names: Brynildsrud
+    given-names: Ola
+    affiliation: Norwegian Institute of Public Health
+  - family-names: Eldholm
+    given-names: Vegard
+    affiliation: Norwegian Institute of Public Health
+  - family-names: Gran
+    given-names: Jon Michael
+    affiliation: University of Oslo and Norwegian Institute of Public Health
+  - family-names: LeBlanc
+    given-names: Marissa
+    affiliation: Norwegian Institute of Public Health and University of Oslo

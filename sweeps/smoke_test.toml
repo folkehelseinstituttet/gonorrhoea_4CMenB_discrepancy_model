@@ -1,0 +1,29 @@
+# Smoke test: the first two runs of the calibration check (one observational setting, null vaccine).
+# About two minutes on two cores; the runs are the calibration check's first two.
+name = "smoke-test"
+description = "Smoke test: two runs of the calibration check"
+seed_base = 2030000
+seeds = 2
+
+[base]
+population = { n = 200000, tier_props = [0.30, 0.125, 0.05, 0.025, 0.30, 0.125, 0.05, 0.025], tier_group = [0, 0, 0, 0, 1, 1, 1, 1], seed_prevalence_ng = 0.25, seed_prevalence_ct = 0.25 }
+behaviour = { act_rate = [0.0066, 0.026, 0.079, 0.165, 0.0066, 0.026, 0.079, 0.165], within_group = 0.98, casual_acts_mean = 4.0, group_casual_acts_mean = [1.5, 4.0] }
+testing = { background_interval = [730.0, 365.0, 180.0, 90.0, 730.0, 365.0, 180.0, 90.0] }
+output = { write_bursts = false, write_episodes = false }
+timeline = { burn_in_days = 9125 }
+trial = { cohorts = [ { name = "main", n_per_arm = 325, min_prior_diagnoses = 1, alt_route_share = 0.1 } ] }
+programme = { enabled = true, cohort_tiers = [0, 1, 2, 3], cohort_fraction = 0.5, coverage = 0.5, uptake_or = 1.0 }
+
+[grid]
+"vaccine.V0" = [0.0]
+
+[[cells]]
+label = "trial_D_m4_c0.3_hi0.8_lo0.1_s0.1__obs_c0.7_p0.3_s0.3_eff0.7784__ct0.19_0.2336"
+"exposure.channels" = [{ name = "hi", per_act_prob = 0.8, clumping = 0.3 }, { name = "lo", per_act_prob = 0.1, clumping = 0.3 }, { name = "obs", per_act_prob = 0.3, clumping = 0.7 }]
+"exposure.group_shares" = [[0.0, 0.0, 1.0], [0.5, 0.5, 0.0]]
+"ng.p_symptomatic" = 0.1
+"ng.group_p_symptomatic" = [0.3, 0.1]
+"behaviour.partner_rate_scale" = 0.782577
+"behaviour.group_partner_scale" = [0.994663, 1.0]
+"ct.per_act_prob" = 0.2336
+"ct.group_per_act_prob" = [0.19, 0.2336]

@@ -1,0 +1,131 @@
+# England-like programme with activity weights in the trial group (kappa 0.5); each vaccine model
+# paired with a null vaccine on the same seeds.
+name = "england-activity-weights"
+description = "England-like programme, activity weights"
+seed_base = 2560000
+paired_seeds = true
+seeds = 16
+
+[base]
+population = { n = 200000, tier_props = [0.30, 0.125, 0.05, 0.025, 0.30, 0.125, 0.05, 0.025], tier_group = [0, 0, 0, 0, 1, 1, 1, 1], seed_prevalence_ng = 0.25, seed_prevalence_ct = 0.25 }
+behaviour = { act_rate = [0.0066, 0.026, 0.079, 0.165, 0.0066, 0.026, 0.079, 0.165], within_group = 0.98 }
+testing = { background_interval = [730.0, 365.0, 180.0, 90.0, 730.0, 365.0, 180.0, 90.0] }
+output = { write_bursts = false, write_episodes = true }
+timeline = { burn_in_days = 9125, follow_up_days = 730, post_trial_days = 248 }
+trial = { cohorts = [ { name = "main", n_per_arm = 325, min_prior_diagnoses = 1, alt_route_share = 0.1 } ] }
+programme = { enabled = false }
+rollout = { enabled = true, population_tiers = [4, 5, 6, 7], partner_tiers = [6, 7], sti_window = 365, acceptance = 0.6, dose_interval_min = 28, protection_delay = 28, log_visits_from = 548 }
+
+[[cells]]
+label = "trial_D_m4_c0.3_hi0.8_lo0.1_s0.1__obs_c0.7_p0.3_s0.3_eff0.7784__ct0.19_0.2336__act_k0.5_s0.325162_ct0.216032|null"
+"exposure.channels" = [{ name = "hi", per_act_prob = 0.8, clumping = 0.3 }, { name = "lo", per_act_prob = 0.1, clumping = 0.3 }, { name = "obs", per_act_prob = 0.3, clumping = 0.7 }]
+"exposure.group_shares" = [[0.0, 0.0, 1.0], [0.5, 0.5, 0.0]]
+"ng.p_symptomatic" = 0.1
+"ng.group_p_symptomatic" = [0.3, 0.1]
+"behaviour.partner_rate_scale" = 0.325162
+"behaviour.group_partner_scale" = [2.393885, 1.0]
+"ct.per_act_prob" = 0.216032
+"ct.group_per_act_prob" = [0.19, 0.216032]
+"behaviour.group_activity_shape" = [inf, 0.5]
+"behaviour.casual_acts_mean" = 4.0
+"behaviour.group_casual_acts_mean" = [1.5, 4.0]
+"vaccine.V0" = 0.0
+"vaccine.alpha" = 0.0
+"vaccine.blunting_b" = 1.0
+"vaccine.blunting_trigger" = "window"
+"vaccine.blunting_window" = 548
+
+[[cells]]
+label = "trial_D_m4_c0.3_hi0.8_lo0.1_s0.1__obs_c0.7_p0.3_s0.3_eff0.7784__ct0.19_0.2336__act_k0.5_s0.325162_ct0.216032|leaky0.5"
+"exposure.channels" = [{ name = "hi", per_act_prob = 0.8, clumping = 0.3 }, { name = "lo", per_act_prob = 0.1, clumping = 0.3 }, { name = "obs", per_act_prob = 0.3, clumping = 0.7 }]
+"exposure.group_shares" = [[0.0, 0.0, 1.0], [0.5, 0.5, 0.0]]
+"ng.p_symptomatic" = 0.1
+"ng.group_p_symptomatic" = [0.3, 0.1]
+"behaviour.partner_rate_scale" = 0.325162
+"behaviour.group_partner_scale" = [2.393885, 1.0]
+"ct.per_act_prob" = 0.216032
+"ct.group_per_act_prob" = [0.19, 0.216032]
+"behaviour.group_activity_shape" = [inf, 0.5]
+"behaviour.casual_acts_mean" = 4.0
+"behaviour.group_casual_acts_mean" = [1.5, 4.0]
+"vaccine.V0" = 0.5
+"vaccine.alpha" = 0.0
+"vaccine.blunting_b" = 1.0
+"vaccine.blunting_trigger" = "window"
+"vaccine.blunting_window" = 548
+
+[[cells]]
+label = "trial_D_m4_c0.3_hi0.8_lo0.1_s0.1__obs_c0.7_p0.3_s0.3_eff0.7784__ct0.19_0.2336__act_k0.5_s0.325162_ct0.216032|leaky0.5_b0_dose"
+"exposure.channels" = [{ name = "hi", per_act_prob = 0.8, clumping = 0.3 }, { name = "lo", per_act_prob = 0.1, clumping = 0.3 }, { name = "obs", per_act_prob = 0.3, clumping = 0.7 }]
+"exposure.group_shares" = [[0.0, 0.0, 1.0], [0.5, 0.5, 0.0]]
+"ng.p_symptomatic" = 0.1
+"ng.group_p_symptomatic" = [0.3, 0.1]
+"behaviour.partner_rate_scale" = 0.325162
+"behaviour.group_partner_scale" = [2.393885, 1.0]
+"ct.per_act_prob" = 0.216032
+"ct.group_per_act_prob" = [0.19, 0.216032]
+"behaviour.group_activity_shape" = [inf, 0.5]
+"behaviour.casual_acts_mean" = 4.0
+"behaviour.group_casual_acts_mean" = [1.5, 4.0]
+"vaccine.V0" = 0.5
+"vaccine.alpha" = 0.0
+"vaccine.blunting_b" = 0.0
+"vaccine.blunting_trigger" = "concurrent"
+"vaccine.blunting_window" = 548
+
+[[cells]]
+label = "trial_D_m4_c0.3_hi0.8_lo0.1_s0.1__obs_c0.7_p0.3_s0.3_eff0.7784__ct0.19_0.2336__act_k0.5_s0.325162_ct0.216032|leaky0.6_b0_12m"
+"exposure.channels" = [{ name = "hi", per_act_prob = 0.8, clumping = 0.3 }, { name = "lo", per_act_prob = 0.1, clumping = 0.3 }, { name = "obs", per_act_prob = 0.3, clumping = 0.7 }]
+"exposure.group_shares" = [[0.0, 0.0, 1.0], [0.5, 0.5, 0.0]]
+"ng.p_symptomatic" = 0.1
+"ng.group_p_symptomatic" = [0.3, 0.1]
+"behaviour.partner_rate_scale" = 0.325162
+"behaviour.group_partner_scale" = [2.393885, 1.0]
+"ct.per_act_prob" = 0.216032
+"ct.group_per_act_prob" = [0.19, 0.216032]
+"behaviour.group_activity_shape" = [inf, 0.5]
+"behaviour.casual_acts_mean" = 4.0
+"behaviour.group_casual_acts_mean" = [1.5, 4.0]
+"vaccine.V0" = 0.6
+"vaccine.alpha" = 0.0
+"vaccine.blunting_b" = 0.0
+"vaccine.blunting_trigger" = "window"
+"vaccine.blunting_window" = 365
+
+[[cells]]
+label = "trial_D_m4_c0.3_hi0.8_lo0.1_s0.1__obs_c0.7_p0.3_s0.3_eff0.7784__ct0.19_0.2336__act_k0.5_s0.325162_ct0.216032|leaky0.6_b0_18m"
+"exposure.channels" = [{ name = "hi", per_act_prob = 0.8, clumping = 0.3 }, { name = "lo", per_act_prob = 0.1, clumping = 0.3 }, { name = "obs", per_act_prob = 0.3, clumping = 0.7 }]
+"exposure.group_shares" = [[0.0, 0.0, 1.0], [0.5, 0.5, 0.0]]
+"ng.p_symptomatic" = 0.1
+"ng.group_p_symptomatic" = [0.3, 0.1]
+"behaviour.partner_rate_scale" = 0.325162
+"behaviour.group_partner_scale" = [2.393885, 1.0]
+"ct.per_act_prob" = 0.216032
+"ct.group_per_act_prob" = [0.19, 0.216032]
+"behaviour.group_activity_shape" = [inf, 0.5]
+"behaviour.casual_acts_mean" = 4.0
+"behaviour.group_casual_acts_mean" = [1.5, 4.0]
+"vaccine.V0" = 0.6
+"vaccine.alpha" = 0.0
+"vaccine.blunting_b" = 0.0
+"vaccine.blunting_trigger" = "window"
+"vaccine.blunting_window" = 548
+
+[[cells]]
+label = "trial_D_m4_c0.3_hi0.8_lo0.1_s0.1__obs_c0.7_p0.3_s0.3_eff0.7784__ct0.19_0.2336__act_k0.5_s0.325162_ct0.216032|aon0.5_b0_18m"
+"exposure.channels" = [{ name = "hi", per_act_prob = 0.8, clumping = 0.3 }, { name = "lo", per_act_prob = 0.1, clumping = 0.3 }, { name = "obs", per_act_prob = 0.3, clumping = 0.7 }]
+"exposure.group_shares" = [[0.0, 0.0, 1.0], [0.5, 0.5, 0.0]]
+"ng.p_symptomatic" = 0.1
+"ng.group_p_symptomatic" = [0.3, 0.1]
+"behaviour.partner_rate_scale" = 0.325162
+"behaviour.group_partner_scale" = [2.393885, 1.0]
+"ct.per_act_prob" = 0.216032
+"ct.group_per_act_prob" = [0.19, 0.216032]
+"behaviour.group_activity_shape" = [inf, 0.5]
+"behaviour.casual_acts_mean" = 4.0
+"behaviour.group_casual_acts_mean" = [1.5, 4.0]
+"vaccine.V0" = 0.5
+"vaccine.alpha" = 1.0
+"vaccine.blunting_b" = 0.0
+"vaccine.blunting_trigger" = "window"
+"vaccine.blunting_window" = 548
